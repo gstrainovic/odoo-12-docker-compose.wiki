@@ -1,0 +1,1 @@
+[Um was gehts](https://github.com/gstrainovic/odoo-12-docker-compose-qms-dms-ssl/wiki#um-was-gehts)
